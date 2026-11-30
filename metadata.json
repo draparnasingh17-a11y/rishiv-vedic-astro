@@ -1,0 +1,6 @@
+{
+  "name": "RISHIV Vedic Astrology",
+  "description": "Free client-side Vedic Astrology (Jyotish) mobile web app featuring Janam Kundali with North Indian Diamond Chart, Daily Panchang, and 36-Gun Ashtakoot Kundali Milan powered by Sidereal Lahiri calculations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
